@@ -1,0 +1,1124 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suzuki Satria F150 Karbu 2013 — Tracker Oli &amp; Jadwal Servis Resmi</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        suzuki: {
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            200: '#bfdbfe',
+                            500: '#0066cc',
+                            600: '#0052a3',
+                            700: '#003d7a',
+                            800: '#002952',
+                            900: '#001a33',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .racing-gradient {
+            background: linear-gradient(135deg, #003d7a 0%, #0066cc 55%, #0ea5e9 100%);
+        }
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased min-h-screen flex flex-col overflow-hidden">
+
+    <!-- 1. GERBANG SANDI LAYAR PENUH (PASSWORD GATE) -->
+    <div id="login-gate" class="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-slate-950/90 backdrop-blur-md">
+        <div class="w-full max-w-md bg-white rounded-3xl shadow-2xl border border-slate-200 overflow-hidden">
+            <div class="racing-gradient px-6 py-7 text-white text-center">
+                <div class="w-14 h-14 mx-auto bg-white/15 backdrop-blur-sm rounded-2xl border border-white/25 flex items-center justify-center shadow-inner mb-3">
+                    <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+                    </svg>
+                </div>
+                <h1 class="text-xl font-extrabold tracking-tight">Satria F150 Karbu 2013</h1>
+                <p class="text-xs text-sky-100 mt-1">Tracker Oli &amp; Jadwal Servis Berkala Resmi</p>
+            </div>
+
+            <form id="login-form" class="p-6 space-y-4">
+                <div>
+                    <label for="login-pass-input" class="block text-xs font-semibold text-slate-700 mb-1.5">Sandi Akses</label>
+                    <div class="relative">
+                        <input type="password" id="login-pass-input" required autocomplete="current-password"
+                            placeholder="Masukkan sandi..."
+                            class="w-full bg-slate-50 border border-slate-300 rounded-xl pl-4 pr-11 py-3 text-sm font-medium text-slate-900 focus:outline-none focus:ring-2 focus:ring-suzuki-500 focus:border-suzuki-500 transition">
+                        <button type="button" onclick="togglePassView('login-pass-input')" title="Lihat/Sembunyikan Sandi"
+                            class="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-700 p-1">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <p id="login-error" class="hidden mt-2 text-xs font-semibold text-rose-600 flex items-center gap-1.5">
+                        <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                        Sandi salah. Silakan coba lagi.
+                    </p>
+                </div>
+
+                <button type="submit" class="w-full bg-suzuki-600 hover:bg-suzuki-700 active:scale-[0.99] text-white font-bold text-sm py-3 rounded-xl shadow-sm transition flex items-center justify-center gap-2">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M8 11V7a4 4 0 118 0m-4 8v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2z"/>
+                    </svg>
+                    Masuk ke Dashboard
+                </button>
+
+                <div class="pt-1 text-center">
+                    <button type="button" onclick="openResetConfirmModal()" class="text-xs font-medium text-slate-500 hover:text-suzuki-600 underline underline-offset-2 transition">
+                        Lupa Sandi?
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- TOAST NOTIFICATION -->
+    <div id="toast-container" class="fixed bottom-4 right-4 z-[140] flex flex-col gap-2 max-w-xs w-full pointer-events-none px-4 sm:px-0"></div>
+
+    <!-- HEADER APLIKASI -->
+    <header class="racing-gradient text-white shadow-lg sticky top-0 z-30">
+        <div class="max-w-6xl mx-auto px-4 py-3.5 flex items-center justify-between gap-3">
+            <div class="flex items-center gap-3 min-w-0">
+                <div class="bg-white/15 backdrop-blur-sm p-2 rounded-xl border border-white/25 shrink-0">
+                    <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                    </svg>
+                </div>
+                <div class="min-w-0">
+                    <h1 class="text-sm sm:text-lg font-extrabold tracking-tight leading-tight truncate">
+                        Suzuki Satria F150 Karbu 2013
+                    </h1>
+                    <p class="text-[11px] sm:text-xs text-sky-100 truncate">Mikuni BS26 &bull; Anjuran Bengkel Resmi Suzuki</p>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-2 shrink-0">
+                <button type="button" onclick="openChangePassModal()" title="Ganti Sandi"
+                    class="flex items-center gap-1.5 bg-white/15 hover:bg-white/25 active:scale-95 transition text-white text-xs font-semibold px-3 py-2 rounded-xl border border-white/25">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M15 7a2 2 0 012 2m4 0a6 6 0 01-7.743 5.743L11 17H9v2H7v2H4a1 1 0 01-1-1v-2.586a1 1 0 01.293-.707l5.964-5.964A6 6 0 1121 9z"/>
+                    </svg>
+                    <span class="hidden sm:inline">Ganti Sandi</span>
+                </button>
+                <button type="button" onclick="lockApp()" title="Kunci Aplikasi"
+                    class="flex items-center gap-1.5 bg-rose-500/90 hover:bg-rose-600 active:scale-95 transition text-white text-xs font-semibold px-3 py-2 rounded-xl border border-rose-300/30 shadow-sm">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+                    </svg>
+                    <span class="hidden sm:inline">Kunci</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- KONTEN UTAMA -->
+    <main class="max-w-6xl mx-auto px-4 py-6 w-full flex-grow space-y-6">
+
+        <!-- 2. BANNER NOTIFIKASI CERDAS & DASHBOARD ODOMETER -->
+        <section id="smart-reminder-banner" class="rounded-2xl p-4 sm:p-5 border shadow-sm transition-all duration-300">
+            <!-- Dirender dinamis oleh JS -->
+        </section>
+
+        <section class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+            <!-- Kartu Odometer Saat Ini -->
+            <div class="lg:col-span-2 bg-white rounded-2xl shadow-sm border border-slate-200 p-5 sm:p-6 relative overflow-hidden">
+                <div class="absolute -right-12 -top-12 w-40 h-40 bg-suzuki-50 rounded-full opacity-80 pointer-events-none"></div>
+
+                <div class="flex flex-wrap items-start justify-between gap-4 relative z-10">
+                    <div>
+                        <span class="text-xs font-semibold uppercase tracking-wider text-slate-500 flex items-center gap-1.5">
+                            <svg class="w-3.5 h-3.5 text-suzuki-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                            Odometer Saat Ini
+                        </span>
+                        <div class="flex items-baseline gap-2 mt-1">
+                            <span id="display-odo" class="text-4xl sm:text-5xl font-extrabold text-slate-900 tracking-tight tabular-nums">45.821</span>
+                            <span class="text-lg font-bold text-slate-400">km</span>
+                        </div>
+                    </div>
+
+                    <button type="button" id="btn-enable-notif" onclick="requestBrowserNotification()"
+                        class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-bold border transition shadow-sm bg-suzuki-50 text-suzuki-700 border-suzuki-200 hover:bg-suzuki-100">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9"/>
+                        </svg>
+                        <span id="notif-btn-text">Aktifkan Notifikasi Browser</span>
+                    </button>
+                </div>
+
+                <!-- Form Update Odometer -->
+                <form id="form-odo" class="mt-5 flex flex-col sm:flex-row gap-2.5 relative z-10">
+                    <div class="relative flex-grow">
+                        <input type="number" step="1" min="0" id="input-odo" required placeholder="Masukkan odometer terbaru..."
+                            class="w-full pl-4 pr-12 py-3 bg-slate-50 border border-slate-300 rounded-xl text-slate-900 font-semibold focus:outline-none focus:ring-2 focus:ring-suzuki-500 transition">
+                        <span class="absolute right-4 top-1/2 -translate-y-1/2 text-slate-400 font-semibold text-sm">km</span>
+                    </div>
+                    <button type="submit" class="bg-suzuki-600 hover:bg-suzuki-700 active:scale-[0.98] text-white font-semibold px-6 py-3 rounded-xl shadow-sm transition flex items-center justify-center gap-2 whitespace-nowrap">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+                        </svg>
+                        Update Odometer
+                    </button>
+                </form>
+            </div>
+
+            <!-- Kartu Ringkasan Status Komponen -->
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5 sm:p-6 flex flex-col justify-between">
+                <div>
+                    <h2 class="text-sm font-bold text-slate-900 uppercase tracking-wider mb-3">Ringkasan Jadwal</h2>
+                    <div class="grid grid-cols-3 gap-2 text-center">
+                        <div class="bg-rose-50 border border-rose-200 rounded-xl p-2.5">
+                            <p id="count-overdue" class="text-2xl font-extrabold text-rose-600 tabular-nums">0</p>
+                            <p class="text-[10px] font-bold text-rose-700 mt-0.5">Terlewat</p>
+                        </div>
+                        <div class="bg-amber-50 border border-amber-200 rounded-xl p-2.5">
+                            <p id="count-soon" class="text-2xl font-extrabold text-amber-600 tabular-nums">0</p>
+                            <p class="text-[10px] font-bold text-amber-700 mt-0.5">Segera</p>
+                        </div>
+                        <div class="bg-emerald-50 border border-emerald-200 rounded-xl p-2.5">
+                            <p id="count-ok" class="text-2xl font-extrabold text-emerald-600 tabular-nums">0</p>
+                            <p class="text-[10px] font-bold text-emerald-700 mt-0.5">Aman</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Opsi Interval Oli Mesin -->
+                <div class="mt-4 pt-4 border-t border-slate-100">
+                    <label for="select-oil-mode" class="block text-xs font-semibold text-slate-600 mb-1.5">Interval Oli Mesin (JASO MA/MA2 10W-40)</label>
+                    <select id="select-oil-mode" onchange="changeOilInterval(this.value)"
+                        class="w-full bg-slate-50 border border-slate-300 rounded-xl px-3 py-2 text-xs font-semibold text-slate-800 focus:ring-2 focus:ring-suzuki-500 focus:outline-none">
+                        <option value="2000">Standar Harian — Setiap 2.000 km</option>
+                        <option value="1500">Pemakaian Berat — Setiap 1.500 km</option>
+                    </select>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. JADWAL SERVIS BERKALA RESMI SUZUKI -->
+        <section class="space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+                <div>
+                    <h2 class="text-lg sm:text-xl font-extrabold text-slate-900 flex items-center gap-2">
+                        <svg class="w-5 h-5 text-suzuki-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/>
+                        </svg>
+                        Jadwal Servis Berkala (Anjuran Dealer Suzuki)
+                    </h2>
+                    <p class="text-xs text-slate-500 mt-0.5">Status otomatis terhitung dari selisih odometer saat ini vs servis terakhir.</p>
+                </div>
+                <div class="flex items-center gap-1.5 text-[11px] font-semibold">
+                    <span class="px-2.5 py-1 rounded-full bg-rose-50 text-rose-700 border border-rose-200">Merah: &le; 0 km</span>
+                    <span class="px-2.5 py-1 rounded-full bg-amber-50 text-amber-700 border border-amber-200">Kuning: Segera</span>
+                    <span class="px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200">Hijau: Aman</span>
+                </div>
+            </div>
+
+            <div id="schedule-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <!-- Kartu jadwal servis dirender oleh JS -->
+            </div>
+        </section>
+
+        <!-- 4. RIWAYAT SERVIS & PENGELUARAN -->
+        <section class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5 sm:p-6">
+            <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+                <div>
+                    <h2 class="text-lg font-bold text-slate-900 flex items-center gap-2">
+                        <svg class="w-5 h-5 text-suzuki-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                        Riwayat Servis &amp; Pengeluaran
+                    </h2>
+                    <p class="text-xs text-slate-500 mt-0.5">Catat servis manual maupun otomatis dari tombol "Tandai Selesai Sekarang".</p>
+                </div>
+                <div class="bg-suzuki-50 border border-suzuki-200 px-4 py-2 rounded-xl text-right">
+                    <p class="text-[10px] font-semibold uppercase tracking-wider text-suzuki-700">Total Pengeluaran</p>
+                    <p id="total-cost-display" class="text-base sm:text-lg font-extrabold text-suzuki-900 tabular-nums">Rp 0</p>
+                </div>
+            </div>
+
+            <!-- Form Tambah Riwayat Manual -->
+            <form id="form-history" class="bg-slate-50 p-4 rounded-xl border border-slate-200 mb-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+                <div>
+                    <label class="block text-[11px] font-semibold text-slate-600 mb-1">Tanggal</label>
+                    <input type="date" id="hist-date" required class="w-full bg-white border border-slate-300 rounded-lg px-3 py-2 text-xs font-medium focus:ring-2 focus:ring-suzuki-500 focus:outline-none">
+                </div>
+                <div>
+                    <label class="block text-[11px] font-semibold text-slate-600 mb-1">Odometer (km)</label>
+                    <input type="number" step="1" min="0" id="hist-km" required placeholder="45821" class="w-full bg-white border border-slate-300 rounded-lg px-3 py-2 text-xs font-medium focus:ring-2 focus:ring-suzuki-500 focus:outline-none">
+                </div>
+                <div>
+                    <label class="block text-[11px] font-semibold text-slate-600 mb-1">Kategori / Komponen</label>
+                    <input type="text" id="hist-category" required placeholder="Oli Mesin / Karburator BS26" class="w-full bg-white border border-slate-300 rounded-lg px-3 py-2 text-xs font-medium focus:ring-2 focus:ring-suzuki-500 focus:outline-none">
+                </div>
+                <div>
+                    <label class="block text-[11px] font-semibold text-slate-600 mb-1">Bengkel / Mandiri</label>
+                    <input type="text" id="hist-shop" required placeholder="Mandiri / Bengkel Resmi Suzuki" class="w-full bg-white border border-slate-300 rounded-lg px-3 py-2 text-xs font-medium focus:ring-2 focus:ring-suzuki-500 focus:outline-none">
+                </div>
+                <div>
+                    <label class="block text-[11px] font-semibold text-slate-600 mb-1">Biaya (Rp)</label>
+                    <input type="number" min="0" step="500" id="hist-cost" required placeholder="65000" class="w-full bg-white border border-slate-300 rounded-lg px-3 py-2 text-xs font-medium focus:ring-2 focus:ring-suzuki-500 focus:outline-none">
+                </div>
+                <div>
+                    <label class="block text-[11px] font-semibold text-slate-600 mb-1">Catatan</label>
+                    <input type="text" id="hist-note" placeholder="Contoh: Ecstar R7000 10W-40" class="w-full bg-white border border-slate-300 rounded-lg px-3 py-2 text-xs font-medium focus:ring-2 focus:ring-suzuki-500 focus:outline-none">
+                </div>
+                <div class="sm:col-span-2 lg:col-span-3 flex justify-end">
+                    <button type="submit" class="w-full sm:w-auto bg-suzuki-600 hover:bg-suzuki-700 text-white text-xs font-bold py-2.5 px-6 rounded-lg transition flex items-center justify-center gap-1.5">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"/>
+                        </svg>
+                        Tambah Riwayat Servis
+                    </button>
+                </div>
+            </form>
+
+            <!-- Tabel Riwayat Responsif -->
+            <div class="overflow-x-auto rounded-xl border border-slate-200">
+                <table class="w-full text-left border-collapse min-w-[760px]">
+                    <thead class="bg-slate-50 text-[11px] uppercase tracking-wider text-slate-500 border-b border-slate-200">
+                        <tr>
+                            <th class="py-3 px-4 font-bold">Tanggal</th>
+                            <th class="py-3 px-4 font-bold">Odometer</th>
+                            <th class="py-3 px-4 font-bold">Komponen</th>
+                            <th class="py-3 px-4 font-bold">Bengkel</th>
+                            <th class="py-3 px-4 font-bold">Catatan</th>
+                            <th class="py-3 px-4 font-bold text-right">Biaya</th>
+                            <th class="py-3 px-4 font-bold text-center w-16">Hapus</th>
+                        </tr>
+                    </thead>
+                    <tbody id="history-tbody" class="divide-y divide-slate-100 text-xs sm:text-sm"></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="mt-8 border-t border-slate-200 bg-white py-4 text-center text-xs text-slate-500">
+        <div class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-2">
+            <p>&copy; 2026 Suzuki Satria F150 Karbu 2013 — Tracker Oli &amp; Jadwal Servis</p>
+            <p class="text-slate-400">Semua data tersimpan otomatis di browser Anda</p>
+        </div>
+    </footer>
+
+    <!-- MODAL GANTI SANDI -->
+    <div id="change-pass-modal" class="fixed inset-0 z-[110] hidden items-center justify-center p-4 bg-slate-900/60 backdrop-blur-sm">
+        <div class="w-full max-w-md bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden">
+            <div class="flex items-center justify-between px-5 py-4 border-b border-slate-100 bg-slate-50">
+                <h3 class="font-bold text-slate-900 flex items-center gap-2 text-sm sm:text-base">Ganti Sandi (Browser Ini)</h3>
+                <button type="button" onclick="closeModal('change-pass-modal')" class="text-slate-400 hover:text-slate-700 p-1 rounded-lg hover:bg-slate-200">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+                </button>
+            </div>
+            <form id="form-change-pass" class="p-5 space-y-3.5">
+                <div>
+                    <label class="block text-xs font-semibold text-slate-700 mb-1">Sandi Lama</label>
+                    <input type="password" id="old-pass-input" required autocomplete="off" class="w-full bg-slate-50 border border-slate-300 rounded-xl px-3.5 py-2.5 text-sm focus:ring-2 focus:ring-suzuki-500 focus:outline-none">
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold text-slate-700 mb-1">Sandi Baru (min. 4 karakter)</label>
+                    <input type="password" id="new-pass-input" required minlength="4" autocomplete="off" class="w-full bg-slate-50 border border-slate-300 rounded-xl px-3.5 py-2.5 text-sm focus:ring-2 focus:ring-suzuki-500 focus:outline-none">
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold text-slate-700 mb-1">Konfirmasi Sandi Baru</label>
+                    <input type="password" id="confirm-pass-input" required minlength="4" autocomplete="off" class="w-full bg-slate-50 border border-slate-300 rounded-xl px-3.5 py-2.5 text-sm focus:ring-2 focus:ring-suzuki-500 focus:outline-none">
+                </div>
+                <div class="flex items-center justify-end gap-2 pt-2">
+                    <button type="button" onclick="closeModal('change-pass-modal')" class="px-4 py-2 rounded-xl text-xs font-semibold text-slate-600 bg-slate-100 hover:bg-slate-200 transition">Batal</button>
+                    <button type="submit" class="px-5 py-2 rounded-xl text-xs font-bold text-white bg-suzuki-600 hover:bg-suzuki-700 transition">Simpan Sandi</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- MODAL EDIT KM SERVIS TERAKHIR -->
+    <div id="edit-km-modal" class="fixed inset-0 z-[115] hidden items-center justify-center p-4 bg-slate-900/60 backdrop-blur-sm">
+        <div class="w-full max-w-sm bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden">
+            <div class="flex items-center justify-between px-5 py-4 border-b border-slate-100 bg-slate-50">
+                <h3 class="font-bold text-slate-900 text-sm">Edit KM Servis Terakhir</h3>
+                <button type="button" onclick="closeModal('edit-km-modal')" class="text-slate-400 hover:text-slate-700 p-1 rounded-lg hover:bg-slate-200">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+                </button>
+            </div>
+            <form id="form-edit-km" class="p-5 space-y-4">
+                <input type="hidden" id="edit-km-id">
+                <div>
+                    <p id="edit-km-title" class="text-xs font-bold text-suzuki-700 mb-2"></p>
+                    <label class="block text-xs font-semibold text-slate-700 mb-1">Odometer Servis Terakhir (km)</label>
+                    <input type="number" step="1" min="0" id="edit-km-input" required class="w-full bg-slate-50 border border-slate-300 rounded-xl px-3.5 py-2.5 text-sm font-semibold focus:ring-2 focus:ring-suzuki-500 focus:outline-none">
+                </div>
+                <div class="flex items-center justify-end gap-2">
+                    <button type="button" onclick="closeModal('edit-km-modal')" class="px-4 py-2 rounded-xl text-xs font-semibold text-slate-600 bg-slate-100 hover:bg-slate-200 transition">Batal</button>
+                    <button type="submit" class="px-5 py-2 rounded-xl text-xs font-bold text-white bg-suzuki-600 hover:bg-suzuki-700 transition">Simpan</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- MODAL KONFIRMASI LUPA SANDI -->
+    <div id="reset-confirm-modal" class="fixed inset-0 z-[120] hidden items-center justify-center p-4 bg-slate-900/70 backdrop-blur-sm">
+        <div class="w-full max-w-sm bg-white rounded-2xl shadow-2xl border border-slate-200 p-5 text-center">
+            <div class="w-12 h-12 mx-auto bg-amber-100 text-amber-600 rounded-full flex items-center justify-center mb-3">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
+                </svg>
+            </div>
+            <h3 class="text-base font-bold text-slate-900">Reset Sandi Browser Ini?</h3>
+            <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">
+                Tindakan ini akan menghapus sandi kustom yang tersimpan di browser ini dan mengembalikannya ke pengaturan awal.
+            </p>
+            <div class="flex items-center justify-center gap-2.5 mt-5">
+                <button type="button" onclick="closeModal('reset-confirm-modal')" class="flex-1 py-2.5 rounded-xl text-xs font-semibold text-slate-600 bg-slate-100 hover:bg-slate-200 transition">Batal</button>
+                <button type="button" onclick="confirmResetPassword()" class="flex-1 py-2.5 rounded-xl text-xs font-bold text-white bg-rose-600 hover:bg-rose-700 transition">Ya, Reset</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL KONFIRMASI HAPUS RIWAYAT -->
+    <div id="delete-confirm-modal" class="fixed inset-0 z-[125] hidden items-center justify-center p-4 bg-slate-900/70 backdrop-blur-sm">
+        <div class="w-full max-w-sm bg-white rounded-2xl shadow-2xl border border-slate-200 p-5 text-center">
+            <div class="w-12 h-12 mx-auto bg-rose-100 text-rose-600 rounded-full flex items-center justify-center mb-3">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/>
+                </svg>
+            </div>
+            <h3 class="text-base font-bold text-slate-900">Hapus Riwayat Ini?</h3>
+            <p class="text-xs text-slate-600 mt-1.5">Data yang sudah dihapus tidak dapat dikembalikan.</p>
+            <div class="flex items-center justify-center gap-2.5 mt-5">
+                <button type="button" onclick="closeModal('delete-confirm-modal')" class="flex-1 py-2.5 rounded-xl text-xs font-semibold text-slate-600 bg-slate-100 hover:bg-slate-200 transition">Batal</button>
+                <button type="button" onclick="confirmDeleteHistory()" class="flex-1 py-2.5 rounded-xl text-xs font-bold text-white bg-rose-600 hover:bg-rose-700 transition">Hapus</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // =====================================================
+        // KONFIGURASI SANDI DEFAULT (UBAH DI SINI JIKA PERLU)
+        // =====================================================
+        const APP_DEFAULT_PASS = 'satria2013';
+        const PASS_KEY = 'satria_gate_hash_v4';
+        const STORAGE_KEY = 'satria_dealer_tracker_v4';
+
+        // =====================================================
+        // JADWAL SERVIS BERKALA ANJURAN DEALER SUZUKI
+        // =====================================================
+        const defaultSchedules = [
+            {
+                id: 'oli_mesin',
+                name: 'Oli Mesin (JASO MA/MA2 10W-40)',
+                spec: 'Kapasitas 1.000 ml (rutin) / 1.100 ml (ganti filter).',
+                interval: 2000,
+                warnThreshold: 300,
+                lastKm: 44000,
+                defaultCost: 65000
+            },
+            {
+                id: 'filter_oli',
+                name: 'Filter Oli Mesin',
+                spec: 'Ganti setiap 2x ganti oli (4.000 km).',
+                interval: 4000,
+                warnThreshold: 300,
+                lastKm: 44000,
+                defaultCost: 25000
+            },
+            {
+                id: 'busi',
+                name: 'Busi (NGK CR8E / Standar)',
+                spec: 'Cek/bersihkan tiap 4.000 km, ganti tiap 8.000 km.',
+                interval: 8000,
+                warnThreshold: 500,
+                lastKm: 40000,
+                defaultCost: 35000
+            },
+            {
+                id: 'filter_udara',
+                name: 'Filter Udara',
+                spec: 'Bersihkan tiap 4.000 km, ganti tiap 12.000 km.',
+                interval: 12000,
+                warnThreshold: 500,
+                lastKm: 36000,
+                defaultCost: 45000
+            },
+            {
+                id: 'karburator',
+                name: 'Karburator (Mikuni BS26)',
+                spec: 'Servis spuyer, setel langsam/angin, cek membran & per vakum.',
+                interval: 6000,
+                warnThreshold: 500,
+                lastKm: 43200,
+                defaultCost: 50000
+            },
+            {
+                id: 'klep_keteng',
+                name: 'Celah Klep / Shim & Rantai Keteng',
+                spec: 'In: 0,10–0,20 mm | Ex: 0,20–0,30 mm & cek tensioner keteng.',
+                interval: 12000,
+                warnThreshold: 500,
+                lastKm: 36000,
+                defaultCost: 120000
+            },
+            {
+                id: 'rantai_roda',
+                name: 'Rantai Roda & Gear Set',
+                spec: 'Lumasi & setel ketegangan tiap 1.000 km; evaluasi ganti tiap 15.000–20.000 km.',
+                interval: 1000,
+                warnThreshold: 200,
+                lastKm: 45000,
+                defaultCost: 15000
+            },
+            {
+                id: 'rem_minyak',
+                name: 'Kampas Rem & Minyak Rem',
+                spec: 'Cek kampas tiap 4.000 km; kuras minyak rem tiap 20.000 km.',
+                interval: 4000,
+                warnThreshold: 300,
+                lastKm: 44000,
+                defaultCost: 20000
+            },
+            {
+                id: 'oli_sok',
+                name: 'Oli Sok Depan',
+                spec: 'Ganti berkala untuk menjaga redaman suspensi depan.',
+                interval: 16000,
+                warnThreshold: 500,
+                lastKm: 32000,
+                defaultCost: 90000
+            },
+            {
+                id: 'kabel_kopling',
+                name: 'Setel/Cek Kabel Kopling & Gas',
+                spec: 'Cek kelancaran, lumasi & setel jarak main handle/gas.',
+                interval: 4000,
+                warnThreshold: 300,
+                lastKm: 44000,
+                defaultCost: 10000
+            }
+        ];
+
+        const defaultState = {
+            currentOdo: 45821,
+            schedules: JSON.parse(JSON.stringify(defaultSchedules)),
+            history: [
+                {
+                    id: 'h1',
+                    date: '2026-12-01',
+                    km: 44000,
+                    category: 'Oli Mesin & Filter Oli',
+                    shop: 'Bengkel Resmi Suzuki',
+                    cost: 90000,
+                    note: 'Ecstar R7000 10W-40 + filter oli baru'
+                },
+                {
+                    id: 'h2',
+                    date: '2026-11-10',
+                    km: 43200,
+                    category: 'Karburator (Mikuni BS26)',
+                    shop: 'Mandiri',
+                    cost: 50000,
+                    note: 'Bersihkan spuyer & setel angin'
+                }
+            ]
+        };
+
+        let state = loadState();
+        let pendingDeleteId = null;
+
+        // =====================================================
+        // UTILITAS UMUM & MODAL
+        // =====================================================
+        function getTodayDate() {
+            const d = new Date();
+            const offset = d.getTimezoneOffset();
+            return new Date(d.getTime() - offset * 60000).toISOString().split('T')[0];
+        }
+
+        function formatInt(num) {
+            return Math.round(Number(num || 0)).toLocaleString('id-ID');
+        }
+
+        function formatRupiah(num) {
+            return 'Rp ' + Math.round(Number(num || 0)).toLocaleString('id-ID');
+        }
+
+        function formatDateIndo(str) {
+            if (!str) return '-';
+            const p = str.split('-');
+            if (p.length !== 3) return str;
+            const bln = ['Jan', 'Feb', 'Mar', 'Apr', 'Mei', 'Jun', 'Jul', 'Agu', 'Sep', 'Okt', 'Nov', 'Des'];
+            return `${p[2]} ${bln[parseInt(p[1], 10) - 1]} ${p[0]}`;
+        }
+
+        function openModal(id) {
+            const el = document.getElementById(id);
+            el.classList.remove('hidden');
+            el.classList.add('flex');
+        }
+
+        function closeModal(id) {
+            const el = document.getElementById(id);
+            el.classList.add('hidden');
+            el.classList.remove('flex');
+        }
+
+        function showToast(msg, type = 'info') {
+            const container = document.getElementById('toast-container');
+            const colors = {
+                success: 'bg-emerald-600 border-emerald-700 text-white',
+                error: 'bg-rose-600 border-rose-700 text-white',
+                warning: 'bg-amber-500 border-amber-600 text-white',
+                info: 'bg-slate-800 border-slate-900 text-white'
+            };
+            const el = document.createElement('div');
+            el.className = `pointer-events-auto px-4 py-3 rounded-xl shadow-lg border text-xs sm:text-sm font-medium transition-all duration-300 translate-y-2 opacity-0 ${colors[type] || colors.info}`;
+            el.textContent = msg;
+            container.appendChild(el);
+            requestAnimationFrame(() => el.classList.remove('translate-y-2', 'opacity-0'));
+            setTimeout(() => {
+                el.classList.add('translate-y-2', 'opacity-0');
+                setTimeout(() => el.remove(), 300);
+            }, 3200);
+        }
+
+        function loadState() {
+            try {
+                const raw = localStorage.getItem(STORAGE_KEY);
+                if (!raw) return JSON.parse(JSON.stringify(defaultState));
+                const parsed = JSON.parse(raw);
+                return {
+                    currentOdo: typeof parsed.currentOdo === 'number' ? parsed.currentOdo : 45821,
+                    schedules: Array.isArray(parsed.schedules) && parsed.schedules.length ? parsed.schedules : JSON.parse(JSON.stringify(defaultSchedules)),
+                    history: Array.isArray(parsed.history) ? parsed.history : JSON.parse(JSON.stringify(defaultState.history))
+                };
+            } catch (e) {
+                return JSON.parse(JSON.stringify(defaultState));
+            }
+        }
+
+        function saveState() {
+            try {
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+            } catch (e) {
+                showToast('Gagal menyimpan data ke localStorage.', 'error');
+            }
+        }
+
+        // =====================================================
+        // GERBANG SANDI (SHA-256 + FALLBACK LOKAL)
+        // =====================================================
+        async function hashPassword(text) {
+            if (window.crypto && window.crypto.subtle && window.isSecureContext) {
+                const buf = await window.crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));
+                return 'sha256:' + Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, '0')).join('');
+            }
+            return 'plain:' + text;
+        }
+
+        async function getStoredHash() {
+            const saved = localStorage.getItem(PASS_KEY);
+            if (saved) return saved;
+            return await hashPassword(APP_DEFAULT_PASS);
+        }
+
+        async function verifyPassword(input) {
+            const expected = await getStoredHash();
+            if (expected.startsWith('plain:')) return ('plain:' + input) === expected;
+            if (expected.startsWith('sha256:') && window.crypto && window.crypto.subtle && window.isSecureContext) {
+                return (await hashPassword(input)) === expected;
+            }
+            return input === APP_DEFAULT_PASS;
+        }
+
+        function togglePassView(id) {
+            const el = document.getElementById(id);
+            el.type = el.type === 'password' ? 'text' : 'password';
+        }
+
+        function unlockApp() {
+            document.getElementById('login-gate').classList.add('hidden');
+            document.body.classList.remove('overflow-hidden');
+            document.getElementById('login-pass-input').value = '';
+            document.getElementById('login-error').classList.add('hidden');
+        }
+
+        function lockApp() {
+            document.getElementById('login-gate').classList.remove('hidden');
+            document.body.classList.add('overflow-hidden');
+            document.getElementById('login-pass-input').value = '';
+            document.getElementById('login-error').classList.add('hidden');
+            setTimeout(() => document.getElementById('login-pass-input').focus(), 100);
+        }
+
+        document.getElementById('login-form').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const val = document.getElementById('login-pass-input').value;
+            if (await verifyPassword(val)) {
+                unlockApp();
+                showToast('Selamat datang! Akses dibuka.', 'success');
+            } else {
+                document.getElementById('login-error').classList.remove('hidden');
+                document.getElementById('login-pass-input').select();
+            }
+        });
+
+        function openChangePassModal() {
+            document.getElementById('form-change-pass').reset();
+            openModal('change-pass-modal');
+            setTimeout(() => document.getElementById('old-pass-input').focus(), 100);
+        }
+
+        document.getElementById('form-change-pass').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const oldPass = document.getElementById('old-pass-input').value;
+            const newPass = document.getElementById('new-pass-input').value;
+            const confirmPass = document.getElementById('confirm-pass-input').value;
+
+            if (!(await verifyPassword(oldPass))) {
+                showToast('Sandi lama salah.', 'error');
+                return;
+            }
+            if (newPass.trim().length < 4) {
+                showToast('Sandi baru minimal 4 karakter.', 'warning');
+                return;
+            }
+            if (newPass !== confirmPass) {
+                showToast('Konfirmasi sandi baru tidak cocok.', 'error');
+                return;
+            }
+            localStorage.setItem(PASS_KEY, await hashPassword(newPass));
+            closeModal('change-pass-modal');
+            showToast('Sandi berhasil diperbarui di browser ini.', 'success');
+        });
+
+        function openResetConfirmModal() {
+            openModal('reset-confirm-modal');
+        }
+
+        function confirmResetPassword() {
+            localStorage.removeItem(PASS_KEY);
+            document.getElementById('login-error').classList.add('hidden');
+            closeModal('reset-confirm-modal');
+            showToast('Sandi browser ini telah direset ke pengaturan awal.', 'info');
+        }
+
+        // =====================================================
+        // NOTIFIKASI BROWSER (NOTIFICATION API)
+        // =====================================================
+        function updateNotifButtonUI() {
+            const btn = document.getElementById('btn-enable-notif');
+            const text = document.getElementById('notif-btn-text');
+            if (!('Notification' in window)) {
+                text.textContent = 'Notifikasi Tidak Didukung';
+                btn.disabled = true;
+                btn.className = 'inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-bold border bg-slate-100 text-slate-400 border-slate-200 cursor-not-allowed';
+                return;
+            }
+            if (Notification.permission === 'granted') {
+                text.textContent = 'Notifikasi Browser Aktif';
+                btn.className = 'inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-bold border bg-emerald-50 text-emerald-700 border-emerald-200';
+            } else if (Notification.permission === 'denied') {
+                text.textContent = 'Notifikasi Diblokir Browser';
+                btn.className = 'inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-bold border bg-rose-50 text-rose-700 border-rose-200';
+            } else {
+                text.textContent = 'Aktifkan Notifikasi Browser';
+                btn.className = 'inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-bold border bg-suzuki-50 text-suzuki-700 border-suzuki-200 hover:bg-suzuki-100';
+            }
+        }
+
+        async function requestBrowserNotification() {
+            if (!('Notification' in window)) {
+                showToast('Browser ini tidak mendukung Notification API.', 'warning');
+                return;
+            }
+            if (Notification.permission === 'granted') {
+                sendReminderNotification(true);
+                return;
+            }
+            const perm = await Notification.requestPermission();
+            updateNotifButtonUI();
+            if (perm === 'granted') {
+                showToast('Notifikasi browser berhasil diaktifkan!', 'success');
+                sendReminderNotification(true);
+            } else {
+                showToast('Izin notifikasi belum diberikan.', 'warning');
+            }
+        }
+
+        function sendReminderNotification(forceTest = false) {
+            if (!('Notification' in window) || Notification.permission !== 'granted') return;
+            const overdue = [];
+            const soon = [];
+            state.schedules.forEach(item => {
+                const rem = (item.lastKm + item.interval) - state.currentOdo;
+                if (rem <= 0) overdue.push(item.name);
+                else if (rem <= item.warnThreshold) soon.push(item.name);
+            });
+
+            if (overdue.length > 0) {
+                new Notification('Wajib Servis Satria F150!', {
+                    body: `Terlewat: ${overdue.slice(0, 3).join(', ')}${overdue.length > 3 ? ' dll.' : ''} (Odo: ${formatInt(state.currentOdo)} km)`
+                });
+            } else if (soon.length > 0) {
+                new Notification('Pengingat Servis Satria F150', {
+                    body: `Segera siapkan: ${soon.slice(0, 3).join(', ')}${soon.length > 3 ? ' dll.' : ''} (Odo: ${formatInt(state.currentOdo)} km)`
+                });
+            } else if (forceTest) {
+                new Notification('Satria F150 Karbu — Semua Aman', {
+                    body: `Odometer ${formatInt(state.currentOdo)} km. Belum ada jadwal servis yang terlewat.`
+                });
+            }
+        }
+
+        // =====================================================
+        // RENDER DASHBOARD, BANNER & JADWAL SERVIS
+        // =====================================================
+        function renderAll() {
+            document.getElementById('display-odo').textContent = formatInt(state.currentOdo);
+            document.getElementById('input-odo').value = state.currentOdo;
+            document.getElementById('hist-km').value = state.currentOdo;
+
+            const oilItem = state.schedules.find(s => s.id === 'oli_mesin');
+            if (oilItem) {
+                document.getElementById('select-oil-mode').value = String(oilItem.interval);
+            }
+
+            let overdueList = [];
+            let soonList = [];
+            let okCount = 0;
+
+            const grid = document.getElementById('schedule-grid');
+            grid.innerHTML = '';
+
+            state.schedules.forEach(item => {
+                const used = Math.max(0, state.currentOdo - item.lastKm);
+                const nextKm = item.lastKm + item.interval;
+                const remaining = nextKm - state.currentOdo;
+                const pct = Math.min(100, Math.max(0, (used / item.interval) * 100));
+
+                let badgeCls, barCls, statusLabel, remText, remCls, cardBorder;
+
+                if (remaining <= 0) {
+                    overdueList.push(item.name);
+                    badgeCls = 'bg-rose-50 text-rose-700 border-rose-200';
+                    barCls = 'bg-rose-500';
+                    statusLabel = 'Wajib Servis';
+                    remText = `Lewat ${formatInt(Math.abs(remaining))} km`;
+                    remCls = 'text-rose-600';
+                    cardBorder = 'border-rose-200 ring-1 ring-rose-100';
+                } else if (remaining <= item.warnThreshold) {
+                    soonList.push(item.name);
+                    badgeCls = 'bg-amber-50 text-amber-700 border-amber-200';
+                    barCls = 'bg-amber-500';
+                    statusLabel = 'Segera Siapkan';
+                    remText = `Sisa ${formatInt(remaining)} km`;
+                    remCls = 'text-amber-600';
+                    cardBorder = 'border-amber-200';
+                } else {
+                    okCount++;
+                    badgeCls = 'bg-emerald-50 text-emerald-700 border-emerald-200';
+                    barCls = 'bg-emerald-500';
+                    statusLabel = 'Aman';
+                    remText = `Sisa ${formatInt(remaining)} km`;
+                    remCls = 'text-emerald-600';
+                    cardBorder = 'border-slate-200';
+                }
+
+                const card = document.createElement('div');
+                card.className = `bg-white rounded-2xl shadow-sm border ${cardBorder} p-4 sm:p-5 flex flex-col justify-between gap-4 transition`;
+                card.innerHTML = `
+                    <div>
+                        <div class="flex items-start justify-between gap-2">
+                            <div>
+                                <h3 class="font-bold text-slate-900 text-sm sm:text-base leading-snug">${item.name}</h3>
+                                <p class="text-[11px] text-slate-500 mt-0.5">${item.spec}</p>
+                            </div>
+                            <span class="shrink-0 text-[11px] font-bold px-2.5 py-1 rounded-full border ${badgeCls}">
+                                ${statusLabel}
+                            </span>
+                        </div>
+
+                        <div class="mt-4">
+                            <div class="flex items-center justify-between text-xs font-semibold mb-1.5">
+                                <span class="text-slate-500">Interval: ${formatInt(item.interval)} km</span>
+                                <span class="${remCls} font-bold tabular-nums">${remText}</span>
+                            </div>
+                            <div class="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden border border-slate-200">
+                                <div class="h-full ${barCls} rounded-full transition-all duration-500" style="width: ${pct}%"></div>
+                            </div>
+                            <div class="flex items-center justify-between text-[11px] text-slate-500 mt-1.5 tabular-nums">
+                                <span>Terakhir: <strong class="text-slate-700">${formatInt(item.lastKm)} km</strong></span>
+                                <span>Target: <strong class="text-suzuki-700">${formatInt(nextKm)} km</strong></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center gap-2 pt-3 border-t border-slate-100">
+                        <button type="button" onclick="markServiceDone('${item.id}')"
+                            class="flex-1 bg-suzuki-600 hover:bg-suzuki-700 active:scale-[0.98] text-white text-xs font-bold py-2.5 px-3 rounded-xl transition">
+                            Tandai Selesai Sekarang
+                        </button>
+                        <button type="button" onclick="openEditKmModal('${item.id}')"
+                            class="bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold py-2.5 px-3 rounded-xl transition whitespace-nowrap">
+                            Edit KM Terakhir
+                        </button>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+
+            document.getElementById('count-overdue').textContent = overdueList.length;
+            document.getElementById('count-soon').textContent = soonList.length;
+            document.getElementById('count-ok').textContent = okCount;
+
+            // Render Banner Notifikasi Cerdas
+            const banner = document.getElementById('smart-reminder-banner');
+            if (overdueList.length > 0) {
+                banner.className = 'rounded-2xl p-4 sm:p-5 border shadow-sm bg-rose-50 border-rose-200 text-rose-900';
+                banner.innerHTML = `
+                    <div class="flex items-start gap-3">
+                        <div class="w-9 h-9 rounded-xl bg-rose-100 text-rose-600 flex items-center justify-center shrink-0">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>
+                        </div>
+                        <div>
+                            <h3 class="text-sm font-extrabold">Peringatan: ${overdueList.length} Komponen Wajib Servis / Terlewat!</h3>
+                            <p class="text-xs text-rose-700 mt-1">${overdueList.join(' • ')}</p>
+                        </div>
+                    </div>
+                `;
+            } else if (soonList.length > 0) {
+                banner.className = 'rounded-2xl p-4 sm:p-5 border shadow-sm bg-amber-50 border-amber-200 text-amber-900';
+                banner.innerHTML = `
+                    <div class="flex items-start gap-3">
+                        <div class="w-9 h-9 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center shrink-0">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                        </div>
+                        <div>
+                            <h3 class="text-sm font-extrabold">Segera Siapkan: ${soonList.length} Komponen Mendekati Jadwal Servis</h3>
+                            <p class="text-xs text-amber-700 mt-1">${soonList.join(' • ')}</p>
+                        </div>
+                    </div>
+                `;
+            } else {
+                banner.className = 'rounded-2xl p-4 sm:p-5 border shadow-sm bg-emerald-50 border-emerald-200 text-emerald-900';
+                banner.innerHTML = `
+                    <div class="flex items-start gap-3">
+                        <div class="w-9 h-9 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                        </div>
+                        <div>
+                            <h3 class="text-sm font-extrabold">Semua Jadwal Servis Aman!</h3>
+                            <p class="text-xs text-emerald-700 mt-1">Tidak ada komponen yang terlewat atau mendekati batas servis pada odometer ${formatInt(state.currentOdo)} km.</p>
+                        </div>
+                    </div>
+                `;
+            }
+
+            renderHistory();
+        }
+
+        document.getElementById('form-odo').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const val = parseInt(document.getElementById('input-odo').value, 10);
+            if (isNaN(val) || val < 0) {
+                showToast('Masukkan angka odometer yang valid.', 'error');
+                return;
+            }
+            state.currentOdo = val;
+            saveState();
+            renderAll();
+            sendReminderNotification(false);
+            showToast(`Odometer diperbarui ke ${formatInt(val)} km.`, 'success');
+        });
+
+        function changeOilInterval(val) {
+            const oil = state.schedules.find(s => s.id === 'oli_mesin');
+            if (oil) {
+                oil.interval = parseInt(val, 10);
+                saveState();
+                renderAll();
+                showToast(`Interval oli mesin diubah ke setiap ${formatInt(oil.interval)} km.`, 'info');
+            }
+        }
+
+        function markServiceDone(id) {
+            const item = state.schedules.find(s => s.id === id);
+            if (!item) return;
+            item.lastKm = state.currentOdo;
+            state.history.unshift({
+                id: 'h_' + Date.now(),
+                date: getTodayDate(),
+                km: state.currentOdo,
+                category: item.name,
+                shop: 'Mandiri / Bengkel',
+                cost: item.defaultCost || 0,
+                note: 'Ditandai selesai dari jadwal berkala'
+            });
+            saveState();
+            renderAll();
+            showToast(`${item.name} ditandai selesai di ${formatInt(state.currentOdo)} km.`, 'success');
+        }
+
+        function openEditKmModal(id) {
+            const item = state.schedules.find(s => s.id === id);
+            if (!item) return;
+            document.getElementById('edit-km-id').value = item.id;
+            document.getElementById('edit-km-title').textContent = item.name;
+            document.getElementById('edit-km-input').value = item.lastKm;
+            openModal('edit-km-modal');
+            setTimeout(() => document.getElementById('edit-km-input').select(), 100);
+        }
+
+        document.getElementById('form-edit-km').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const id = document.getElementById('edit-km-id').value;
+            const km = parseInt(document.getElementById('edit-km-input').value, 10);
+            const item = state.schedules.find(s => s.id === id);
+            if (!item || isNaN(km) || km < 0) return;
+            item.lastKm = km;
+            saveState();
+            closeModal('edit-km-modal');
+            renderAll();
+            showToast(`KM terakhir ${item.name} diperbarui ke ${formatInt(km)} km.`, 'success');
+        });
+
+        // =====================================================
+        // RIWAYAT SERVIS & PENGELUARAN
+        // =====================================================
+        function renderHistory() {
+            const tbody = document.getElementById('history-tbody');
+            tbody.innerHTML = '';
+
+            let totalCost = 0;
+            state.history.forEach(r => totalCost += Number(r.cost || 0));
+            document.getElementById('total-cost-display').textContent = formatRupiah(totalCost);
+
+            if (!state.history.length) {
+                tbody.innerHTML = `
+                    <tr>
+                        <td colspan="7" class="py-8 text-center text-slate-400 text-xs">
+                            Belum ada riwayat servis. Tambahkan melalui form di atas atau tombol "Tandai Selesai Sekarang".
+                        </td>
+                    </tr>
+                `;
+                return;
+            }
+
+            const sorted = [...state.history].sort((a, b) => new Date(b.date) - new Date(a.date));
+            sorted.forEach(row => {
+                const tr = document.createElement('tr');
+                tr.className = 'hover:bg-slate-50 transition';
+                tr.innerHTML = `
+                    <td class="py-3 px-4 whitespace-nowrap text-slate-700 font-medium">${formatDateIndo(row.date)}</td>
+                    <td class="py-3 px-4 whitespace-nowrap">
+                        <span class="bg-suzuki-50 text-suzuki-700 font-bold text-xs px-2 py-1 rounded-lg">${formatInt(row.km)} km</span>
+                    </td>
+                    <td class="py-3 px-4 font-semibold text-slate-800">${row.category}</td>
+                    <td class="py-3 px-4 text-slate-600 whitespace-nowrap">${row.shop || '-'}</td>
+                    <td class="py-3 px-4 text-slate-500 text-xs">${row.note || '-'}</td>
+                    <td class="py-3 px-4 text-right font-bold text-slate-800 whitespace-nowrap tabular-nums">${formatRupiah(row.cost)}</td>
+                    <td class="py-3 px-4 text-center">
+                        <button type="button" onclick="openDeleteConfirm('${row.id}')" title="Hapus"
+                            class="text-slate-400 hover:text-rose-600 p-1.5 rounded-lg hover:bg-rose-50 transition">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/>
+                            </svg>
+                        </button>
+                    </td>
+                `;
+                tbody.appendChild(tr);
+            });
+        }
+
+        document.getElementById('form-history').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const date = document.getElementById('hist-date').value;
+            const km = parseInt(document.getElementById('hist-km').value, 10);
+            const category = document.getElementById('hist-category').value.trim();
+            const shop = document.getElementById('hist-shop').value.trim();
+            const cost = parseInt(document.getElementById('hist-cost').value, 10) || 0;
+            const note = document.getElementById('hist-note').value.trim();
+            if (!date || isNaN(km) || !category) return;
+
+            state.history.unshift({
+                id: 'h_' + Date.now(),
+                date, km, category, shop, cost, note
+            });
+
+            document.getElementById('hist-category').value = '';
+            document.getElementById('hist-shop').value = '';
+            document.getElementById('hist-cost').value = '';
+            document.getElementById('hist-note').value = '';
+            saveState();
+            renderHistory();
+            showToast('Riwayat servis berhasil ditambahkan.', 'success');
+        });
+
+        function openDeleteConfirm(id) {
+            pendingDeleteId = id;
+            openModal('delete-confirm-modal');
+        }
+
+        function confirmDeleteHistory() {
+            if (pendingDeleteId) {
+                state.history = state.history.filter(h => h.id !== pendingDeleteId);
+                pendingDeleteId = null;
+                saveState();
+                renderHistory();
+                showToast('Riwayat servis dihapus.', 'info');
+            }
+            closeModal('delete-confirm-modal');
+        }
+
+        // Tutup modal saat klik area backdrop
+        ['change-pass-modal', 'edit-km-modal', 'reset-confirm-modal', 'delete-confirm-modal'].forEach(id => {
+            document.getElementById(id).addEventListener('click', (e) => {
+                if (e.target.id === id) closeModal(id);
+            });
+        });
+
+        // =====================================================
+        // INISIALISASI
+        // =====================================================
+        window.addEventListener('DOMContentLoaded', () => {
+            document.getElementById('hist-date').value = getTodayDate();
+            updateNotifButtonUI();
+            renderAll();
+            setTimeout(() => document.getElementById('login-pass-input').focus(), 100);
+        });
+    </script>
+</body>
+</html>
